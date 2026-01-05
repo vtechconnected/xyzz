@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Indian Knowledge System - PPT</title>
+
+<!-- Tailwind CSS -->
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet"/>
+
+<style>
+  .sanskrit-text { font-family: 'Tiro Devanagari Sanskrit', serif; }
+  .serif-title { font-family: 'Playfair Display', serif; }
+  .body-font { font-family: 'Lato', sans-serif; }
+</style>
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+<!-- Slide Container -->
+<div class="w-[1280px] h-[720px] bg-white shadow-2xl rounded-lg relative overflow-hidden p-12">
+
+  <!-- Om -->
+  <div class="text-center mb-6">
+    <p class="text-7xl text-orange-600 sanskrit-text">ॐ</p>
+  </div>
+
+  <!-- Titles -->
+  <div class="text-center mb-10">
+    <h1 class="text-6xl font-bold text-blue-900 sanskrit-text">
+      भारतीय ज्ञान-परम्परा
+    </h1>
+    <h2 class="text-5xl font-bold serif-title mt-4 text-gray-800 border-b-4 border-orange-400 inline-block px-6">
+      Indian Knowledge System
+    </h2>
+    <p class="mt-4 text-xl italic text-gray-600 body-font">
+      Overview of Vedas, Vedangas, Upangas and Upvedas
+    </p>
+  </div>
+
+  <!-- Details -->
+  <div class="max-w-lg mx-auto mb-10">
+    <div class="flex justify-between border-b py-2">
+      <span class="font-bold">Presented By</span>
+      <span>[Your Name]</span>
+    </div>
+    <div class="flex justify-between border-b py-2">
+      <span class="font-bold">Course / Institution</span>
+      <span>[Details]</span>
+    </div>
+  </div>
+
+  <!-- Shloka -->
+  <div class="bg-orange-50 p-6 rounded-xl border border-orange-200">
+    <p class="text-2xl text-center sanskrit-text text-blue-900 mb-3">
+      ॐ सह नाववतु। सह नौ भुनक्तु।<br>
+      सह वीर्यं करवावहै।<br>
+      तेजस्वि नावधीतमस्तु मा विद्विषावहै। ॐ शान्तिः॥
+    </p>
+    <p class="text-center italic text-gray-700 serif-title">
+      May we learn together, grow together, and study in harmony.
+    </p>
+  </div>
+
+</div>
+
+<!-- DOWNLOAD BUTTON -->
+<button
+  onclick="downloadPPT()"
+  class="fixed bottom-6 right-6 bg-orange-600 hover:bg-orange-700 text-white font-bold py-3 px-6 rounded-xl shadow-lg"
+>
+  Download PPTX
+</button>
+
+<!-- PPTX Library -->
+<script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.10.0/dist/pptxgen.bundle.js"></script>
+
+<!-- PPT GENERATION SCRIPT -->
+<script>
+function downloadPPT() {
+  let pptx = new PptxGenJS();
+
+  /* ---------------- SLIDE 1 : TITLE ---------------- */
+  let slide1 = pptx.addSlide();
+
+  slide1.addText("Indian Knowledge System", {
+    x: 1,
+    y: 0.8,
+    w: 8,
+    fontSize: 36,
+    bold: true,
+    align: pptx.AlignH.center
+  });
+
+  slide1.addText("भारतीय ज्ञान-परम्परा", {
+    x: 1,
+    y: 1.8,
+    w: 8,
+    fontSize: 28,
+    color: "EA580C",
+    align: pptx.AlignH.center
+  });
+
+  slide1.addText(
+    "Overview of Vedas, Vedangas, Upangas and Upvedas",
+    {
+      x: 1,
+      y: 3,
+      w: 8,
+      fontSize: 18,
+      align: pptx.AlignH.center
+    }
+  );
+
+  /* ---------------- SLIDE 2 : 4 VEDAS ---------------- */
+  let slide2 = pptx.addSlide();
+  slide2.addText("Four Vedas", { x: 0.5, y: 0.5, fontSize: 30, bold: true });
+
+  slide2.addText(
+    "• Rig Veda – Hymns\n• Sama Veda – Music\n• Yajur Veda – Rituals\n• Atharva Veda – Daily Life & Philosophy",
+    { x: 0.5, y: 1.5, fontSize: 20 }
+  );
+
+  /* ---------------- SLIDE 3 : 6 VEDANGAS ---------------- */
+  let slide3 = pptx.addSlide();
+  slide3.addText("Six Vedangas", { x: 0.5, y: 0.5, fontSize: 30, bold: true });
+
+  slide3.addText(
+    "• Shiksha\n• Kalpa\n• Vyakarana\n• Nirukta\n• Chandas\n• Jyotisha",
+    { x: 0.5, y: 1.5, fontSize: 20 }
+  );
+
+  /* ---------------- SLIDE 4 : 4 UPANGAS ---------------- */
+  let slide4 = pptx.addSlide();
+  slide4.addText("Four Upangas", { x: 0.5, y: 0.5, fontSize: 30, bold: true });
+
+  slide4.addText(
+    "• Nyaya\n• Mimamsa\n• Dharma Shastra\n• Puranas",
+    { x: 0.5, y: 1.5, fontSize: 20 }
+  );
+
+  /* ---------------- SLIDE 5 : 4 UPAVEDAS ---------------- */
+  let slide5 = pptx.addSlide();
+  slide5.addText("Four Upavedas", { x: 0.5, y: 0.5, fontSize: 30, bold: true });
+
+  slide5.addText(
+    "• Ayurveda\n• Dhanurveda\n• Gandharvaveda\n• Arthashastra",
+    { x: 0.5, y: 1.5, fontSize: 20 }
+  );
+
+  pptx.writeFile("Indian_Knowledge_System_Presentation.pptx");
+}
+</script>
+
+</body>
+</html>
